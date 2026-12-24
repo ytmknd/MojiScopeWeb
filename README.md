@@ -2,9 +2,11 @@
 
 MojiScope Web is the browser version of MojiScope, a Windows desktop tool for inspecting text character by character. Type or paste any text to see each character's code point, Unicode block, general category, UTF-8 and UTF-16LE bytes, and any attached variation selector (IVS). The user interface is in Japanese.
 
+**[Open MojiScope Web](https://ytmknd.github.io/MojiScopeWeb/)**
+
 ## Usage
 
-Open `index.html` in a browser. There is nothing to install or build.
+Open the [hosted version](https://ytmknd.github.io/MojiScopeWeb/), or download the files and open `index.html` in a browser. There is nothing to install or build.
 
 To host it, put `index.html`, `style.css`, `blocks.js`, `analyzer.js`, and `app.js` in the same folder on any static web server. No server-side code is needed.
 
