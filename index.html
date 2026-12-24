@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>文字コード調査ツール（IVS対応）</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>文字コード調査ツール（IVS対応）</h1>
+
+<div class="toolbar">
+  <label>フォント:
+    <select id="font"></select>
+  </label>
+  <input id="customFont" type="text" placeholder="フォント名を入力" aria-label="フォント名" autocomplete="off" hidden>
+  <label>サイズ:
+    <select id="size"></select>
+  </label>
+  <button id="loadFonts" type="button" hidden>インストール済みフォントを読み込む</button>
+  <span id="fontStatus" role="status"></span>
+</div>
+
+<textarea id="input" spellcheck="false" autocomplete="off" autocapitalize="off" autofocus
+  aria-label="調べる文字" placeholder="調べる文字を入力または貼り付け"></textarea>
+
+<div id="result" class="result" tabindex="0" role="region" aria-label="解析結果">
+  <table>
+    <colgroup>
+      <col style="width:60px"><col style="width:70px"><col style="width:120px"><col style="width:250px">
+      <col style="width:170px"><col style="width:130px"><col style="width:130px"><col style="width:140px">
+    </colgroup>
+    <thead>
+      <tr>
+        <th scope="col">#</th><th scope="col">文字</th><th scope="col">コードポイント</th>
+        <th scope="col">Unicodeブロック</th><th scope="col">文字カテゴリ</th>
+        <th scope="col">UTF-8</th><th scope="col">UTF-16LE</th><th scope="col">IVS/備考</th>
+      </tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+</div>
+
+<script src="blocks.js"></script>
+<script src="analyzer.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
